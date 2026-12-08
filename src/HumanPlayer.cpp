@@ -4,6 +4,7 @@
 
 #include "Player.h"
 
+
 Player::Player(std::string name, Disc colour) : name_(std::move(name)), colour_(colour) {}
 
 HumanPlayer::HumanPlayer(std::string name, Disc colour) : Player(std::move(name), colour) {}
