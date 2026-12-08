@@ -1,0 +1,38 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Reversi",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-std=c++17", "-Wall", "-Wextra", "-O2", "-g",
+                "-Iinclude",
+                "src/*.cpp",
+                "-o", "bin/reversi"
+            ],
+            "windows": {
+                "command": "g++",
+                "args": [
+                    "-std=c++17", "-Wall", "-Wextra", "-O2", "-g", "-static",
+                    "-Iinclude",
+                    "src/*.cpp",
+                    "-o", "bin/reversi.exe"
+                ]
+            },
+            "options": { "cwd": "${workspaceFolder}" },
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Run Reversi",
+            "type": "shell",
+            "command": "bin/reversi",
+            "windows": { "command": "${workspaceFolder}\\bin\\reversi.exe" },
+            "dependsOn": "Build Reversi",
+            "options": { "cwd": "${workspaceFolder}" },
+            "presentation": { "focus": true, "panel": "dedicated", "clear": true },
+            "problemMatcher": []
+        }
+    ]
+}

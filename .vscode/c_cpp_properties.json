@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            "name": "Reversi",
+            "includePath": ["${workspaceFolder}/include"],
+            "cppStandard": "c++17",
+            "intelliSenseMode": "${default}"
+        }
+    ],
+    "version": 4
+}

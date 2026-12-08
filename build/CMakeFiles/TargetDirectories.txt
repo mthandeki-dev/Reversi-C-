@@ -1,0 +1,3 @@
+/home/wtc/Documents/C++ Projects/Reversi/build/CMakeFiles/reversi.dir
+/home/wtc/Documents/C++ Projects/Reversi/build/CMakeFiles/edit_cache.dir
+/home/wtc/Documents/C++ Projects/Reversi/build/CMakeFiles/rebuild_cache.dir

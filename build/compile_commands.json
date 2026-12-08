@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/wtc/Documents/C++ Projects/Reversi/build",
+  "command": "/usr/bin/g++ -I\"/home/wtc/Documents/C++ Projects/Reversi/include\" -g -Wall -Wextra -std=gnu++17 -o CMakeFiles/reversi.dir/src/AIPlayer.cpp.o -c \"/home/wtc/Documents/C++ Projects/Reversi/src/AIPlayer.cpp\"",
+  "file": "/home/wtc/Documents/C++ Projects/Reversi/src/AIPlayer.cpp"
+},
+{
+  "directory": "/home/wtc/Documents/C++ Projects/Reversi/build",
+  "command": "/usr/bin/g++ -I\"/home/wtc/Documents/C++ Projects/Reversi/include\" -g -Wall -Wextra -std=gnu++17 -o CMakeFiles/reversi.dir/src/Board.cpp.o -c \"/home/wtc/Documents/C++ Projects/Reversi/src/Board.cpp\"",
+  "file": "/home/wtc/Documents/C++ Projects/Reversi/src/Board.cpp"
+},
+{
+  "directory": "/home/wtc/Documents/C++ Projects/Reversi/build",
+  "command": "/usr/bin/g++ -I\"/home/wtc/Documents/C++ Projects/Reversi/include\" -g -Wall -Wextra -std=gnu++17 -o CMakeFiles/reversi.dir/src/Game.cpp.o -c \"/home/wtc/Documents/C++ Projects/Reversi/src/Game.cpp\"",
+  "file": "/home/wtc/Documents/C++ Projects/Reversi/src/Game.cpp"
+},
+{
+  "directory": "/home/wtc/Documents/C++ Projects/Reversi/build",
+  "command": "/usr/bin/g++ -I\"/home/wtc/Documents/C++ Projects/Reversi/include\" -g -Wall -Wextra -std=gnu++17 -o CMakeFiles/reversi.dir/src/HumanPlayer.cpp.o -c \"/home/wtc/Documents/C++ Projects/Reversi/src/HumanPlayer.cpp\"",
+  "file": "/home/wtc/Documents/C++ Projects/Reversi/src/HumanPlayer.cpp"
+},
+{
+  "directory": "/home/wtc/Documents/C++ Projects/Reversi/build",
+  "command": "/usr/bin/g++ -I\"/home/wtc/Documents/C++ Projects/Reversi/include\" -g -Wall -Wextra -std=gnu++17 -o CMakeFiles/reversi.dir/src/Renderer.cpp.o -c \"/home/wtc/Documents/C++ Projects/Reversi/src/Renderer.cpp\"",
+  "file": "/home/wtc/Documents/C++ Projects/Reversi/src/Renderer.cpp"
+},
+{
+  "directory": "/home/wtc/Documents/C++ Projects/Reversi/build",
+  "command": "/usr/bin/g++ -I\"/home/wtc/Documents/C++ Projects/Reversi/include\" -g -Wall -Wextra -std=gnu++17 -o CMakeFiles/reversi.dir/src/main.cpp.o -c \"/home/wtc/Documents/C++ Projects/Reversi/src/main.cpp\"",
+  "file": "/home/wtc/Documents/C++ Projects/Reversi/src/main.cpp"
+}
+]
